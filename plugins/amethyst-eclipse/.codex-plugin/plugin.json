@@ -1,0 +1,21 @@
+{
+  "name": "amethyst-eclipse",
+  "version": "1.0.1",
+  "description": "紫晶日蚀：浅色与深色桌面配色、原色恢复和可选的实验性 Mac 聊天壁纸。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "紫晶日蚀 · Amethyst",
+    "shortDescription": "月白与夜紫双主题，可选紫晶龙娘聊天背景",
+    "longDescription": "配色保留现有明暗偏好，可单独恢复。壁纸不是官方插件能力，需在支持的 Mac 客户端退出后，手动运行随包启动器并确认。截图为模拟预览。",
+    "category": "Productivity",
+    "brandColor": "#8554CB",
+    "logo": "./skills/eclipse-skin/assets/avatar.png",
+    "composerIcon": "./skills/eclipse-skin/assets/avatar.png",
+    "screenshots": ["./night.jpg", "./day.jpg"],
+    "defaultPrompt": [
+      "启用紫晶日蚀配色",
+      "检查紫晶日蚀壁纸能否启动",
+      "恢复紫晶日蚀之前的配色"
+    ]
+  }
+}

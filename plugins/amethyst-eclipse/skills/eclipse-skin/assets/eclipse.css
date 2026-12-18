@@ -1,0 +1,25 @@
+/* Local artwork only. The desktop keeps control of layout, input and text colors. */
+@media screen and (forced-colors: none) and (prefers-contrast: no-preference) {
+  :root[data-theme="light"] { --eclipse-weight: .77; }
+  :root[data-codex-window-type="electron"] main[data-app-shell-main-surface="default"]
+  [data-app-shell-main-pane]:not([data-app-shell-right-panel-full-width="true"]) {
+    isolation: isolate;
+    --eclipse-alpha: OPACITY;
+    --eclipse-veil: linear-gradient(90deg, #0003, #0002 38%, #0004 62%, #000f 83%);
+    &:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      border-radius: inherit;
+      background: url("data:image/jpeg;base64,ARTWORK") 81% 24% / cover no-repeat;
+      mask-image: var(--eclipse-veil), linear-gradient(#0009, #000 26%, #000e 56%, #0004 100%);
+      mask-composite: intersect;
+      opacity: calc(var(--eclipse-alpha) * var(--eclipse-weight, 1));
+    }
+    @media (max-width: 960px) {
+      --eclipse-veil: linear-gradient(90deg, #0002, #0003 52%, #0009 82%);
+    }
+  }
+}

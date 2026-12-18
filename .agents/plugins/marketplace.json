@@ -1,0 +1,12 @@
+{
+  "name": "amethyst-eclipse-skins",
+  "interface": { "displayName": "Amethyst · 紫晶日蚀" },
+  "plugins": [
+    {
+      "name": "amethyst-eclipse",
+      "source": { "source": "local", "path": "./plugins/amethyst-eclipse" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}
